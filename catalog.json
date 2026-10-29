@@ -2,6 +2,16 @@
   "version": 1,
   "trips": [
     {
+      "id": "baku-poi-finder",
+      "name": "Baku POI Finder",
+      "dateRange": "155 places · food · breakfast · dessert · cafés · activities · shopping · photo · essentials",
+      "days": 1,
+      "places": 155,
+      "kind": "places",
+      "updatedAt": "2026-10-29T17:51:11Z",
+      "dataPath": "trips/baku-poi-finder.json"
+    },
+    {
       "id": "garmisch-poi-finder",
       "name": "Garmisch POI Finder",
       "dateRange": "158 places · food · breakfast · dessert · cafés · activities · shopping · photo · essentials",
