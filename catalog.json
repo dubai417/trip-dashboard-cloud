@@ -8,7 +8,7 @@
       "days": 1,
       "places": 155,
       "kind": "places",
-      "updatedAt": "2026-10-29T17:51:11Z",
+      "updatedAt": "2026-11-02T16:53:41Z",
       "dataPath": "trips/baku-poi-finder.json"
     },
     {
@@ -18,7 +18,7 @@
       "days": 1,
       "places": 158,
       "kind": "places",
-      "updatedAt": "2026-09-24T14:19:52Z",
+      "updatedAt": "2026-11-02T16:53:38Z",
       "dataPath": "trips/garmisch-poi-finder.json"
     },
     {
@@ -28,7 +28,7 @@
       "days": 1,
       "places": 156,
       "kind": "places",
-      "updatedAt": "2026-09-24T14:19:51Z",
+      "updatedAt": "2026-11-02T16:53:34Z",
       "dataPath": "trips/engadin-poi-finder.json"
     },
     {
@@ -166,7 +166,7 @@
       "days": 1,
       "places": 279,
       "kind": "places",
-      "updatedAt": "2026-09-24T14:19:49Z",
+      "updatedAt": "2026-11-02T16:53:29Z",
       "dataPath": "trips/zurich-poi-finder.json"
     },
     {
