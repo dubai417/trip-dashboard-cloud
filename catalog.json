@@ -2,6 +2,16 @@
   "version": 1,
   "trips": [
     {
+      "id": "tokyo-poi-finder",
+      "name": "Tokyo POI Finder",
+      "dateRange": "337 places · food · breakfast · dessert · cafés · activities · shopping · photo · essentials",
+      "days": 1,
+      "places": 337,
+      "kind": "places",
+      "updatedAt": "2026-12-22T22:39:14Z",
+      "dataPath": "trips/tokyo-poi-finder.json"
+    },
+    {
       "id": "tokyo-new-year-2026",
       "name": "Tokyo New Year 2026/27 — Ginza, Mt Fuji, Hakone",
       "dateRange": "7 days · 26 Dec 2026 – 1 Jan 2027 · Tokyo → Mt Fuji → Hakone → Tokyo",
